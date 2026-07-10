@@ -1,16 +1,21 @@
-## Hi there 👋
+<a href="https://xbaruz.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
+  <img src="./assets/baner.jpg" alt="Baner" width="100%">
+</a>
 
-<!--
-**xBaruz/xBaruz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🧑‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Name:** Bartłomiej Mazurkiewicz
+* **Education:** Bachelor of Engineering, major in *Software Engineering*
+* **Current status:** Master's degree student, major in *Cybersecurity*
+
+---
+
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,dotnet,cs,spring,java,py,postgres,mysql,docker,git,github,windows,linux" alt="My Tech Stack" />
+</p>
+
+---
